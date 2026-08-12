@@ -1,4 +1,10 @@
 -------------------------------------------------------------------
+Mon Dec 21 11:44:55 UTC 2026 - José Iván López González <jlopez@suse.com>
+
+- Fix automatic generation of crypt names (bsc#1247173).
+- 4.7.4
+
+-------------------------------------------------------------------
 Fri Feb 21 13:30:05 UTC 2025 - Knut Anderssen <kanderssen@suse.com>
 
 - Added AutoYaST support for selecting the APQNs and pervasive
