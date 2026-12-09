@@ -202,10 +202,10 @@ describe Y2Storage::Filesystems::Type do
         it "vfat has the correct fstab options for a utf8 locale" do
           Yast::Encoding.SetUtf8Lang(true)
           Yast::Encoding.SetEncLang("de_DE")
-          expect(described_class::VFAT.default_fstab_options("/boot")).to eq ["utf8", "dmask=0077"]
-          expect(described_class::VFAT.default_fstab_options("/boot/efi")).to eq ["utf8", "dmask=0077"]
+          expect(described_class::VFAT.default_fstab_options("/boot")).to eq ["utf8", "umask=0077"]
+          expect(described_class::VFAT.default_fstab_options("/boot/efi")).to eq ["utf8", "umask=0077"]
           expect(described_class::VFAT.default_fstab_options("/boot/whatever")).to eq ["utf8",
-                                                                                       "dmask=0077"]
+                                                                                       "umask=0077"]
         end
 
         it "vfat has the correct fstab options for a non-utf8 de_DE locale" do
