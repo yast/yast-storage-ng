@@ -131,7 +131,6 @@ module Y2Storage
       dm_table_name.respond_to?(:size) && dm_table_name.size <= MAX_DM_TABLE_NAME_SIZE
     end
 
-
     # Position of the first block of the region
     #
     # @return [Integer]
