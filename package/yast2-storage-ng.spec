@@ -47,8 +47,8 @@ BuildRequires:  rubygem(%{rb_default_ruby_abi}:parallel_tests)
 
 # findutils for xargs
 Requires:       findutils
-# New Md size calculation
-Requires:       libstorage-ng-ruby >= 4.4.76
+# is_valid_dm_table_name function
+Requires:       libstorage-ng-ruby >= 4.5.273
 # Replace PackageSystem with Package
 Requires:       yast2 >= 4.4.38
 # Y2Packager::Repository
